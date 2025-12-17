@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.versatileitsol.farmojo",
+      "sha256_cert_fingerprints": [
+        "F1:4E:CB:4B:FF:4E:DD:98:A8:CD:AD:D9:A6:4F:45:99:1C:C4:75:0D:0F:2C:D0:B5:C4:2F:C8:1D:8F:E8:60:57",
+        "2B:BF:A8:3D:E9:9C:B3:67:50:20:54:1B:79:B0:8D:16:33:38:58:F5:5B:AA:16:2F:92:7A:8E:E8:F2:EC:4B:0C"
+      ]
+    }
+  }
+]

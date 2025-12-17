@@ -1,0 +1,13 @@
+{
+  "app_id": "427564",
+  "key": "ot0ijpapblkp7ixgka1m",
+  "secret": "hwzt0eq38pjdkoc0uun6",
+  "host": "farmojo.com",
+  "port": 6001,
+  "scheme": "http",
+  "path": "/app",
+  "options": {
+    "encrypted": true,
+    "useTLS": true
+  }
+}
